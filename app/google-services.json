@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "280211226216",
+    "project_id": "miprojectoandroiddam",
+    "storage_bucket": "miprojectoandroiddam.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:280211226216:android:63e9fade987cb91e8505dd",
+        "android_client_info": {
+          "package_name": "com.example.miprojectoandroid"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAwOaUiNwWNEBqDPhZjp12sCov6SwEa29U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
